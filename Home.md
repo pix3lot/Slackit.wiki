@@ -9,6 +9,8 @@ Alerts that are already written in are:
 * Central model was opened
 * User closed the file without synching to central
 
+![](https://slack-files.com/files-pub/T0BC28RTN-F0BM6V388-d1ec517fca/slack-it-2.jpg)
+
 ![](https://slack-files.com/files-pub/T0BC28RTN-F0BLQ783X-6ec2558f34/pasted_image_at_2015_10_01_09_51_am.png)
 
 ![](https://slack-files.com/files-pub/T0BC28RTN-F0BLVL5HP-2288271363/pasted_image_at_2015_10_01_10_06_am.png)
