@@ -11,7 +11,7 @@ Alerts that are already written in are:
 
 ![](https://slack-files.com/files-pub/T0BC28RTN-F0BM6V388-d1ec517fca/slack-it-2.jpg)
 
-![](https://slack-files.com/files-pub/T02LTLQUU-F1ATJPE91-fca0608b79/slack-window-01.jpg)
+![](https://files.slack.com/files-pri/T02LTLQUU-F1ATJPE91/slack-window-01.jpg?pub_secret=fca0608b79)
 
 ![](https://slack-files.com/files-pub/T0BC28RTN-F0BLVL5HP-2288271363/pasted_image_at_2015_10_01_10_06_am.png)
 
